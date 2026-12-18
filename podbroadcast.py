@@ -13,7 +13,7 @@ from http.server import HTTPServer, BaseHTTPRequestHandler
 from urllib.parse import parse_qs, urlparse
 
 
-DEFAULT_HOST = '0.0.0.0'
+DEFAULT_HOST = '0.0.0.0' # 0.0.0.0 to allow connections from all ips, otherwise specify an IP here, does not currently support multiple IPs.
 DEFAULT_PORT = 8080
 PODMAN_COMMAND_TIMEOUT_SECONDS = 10
 CPU_USAGE_SAMPLE_SECONDS = 0.1
