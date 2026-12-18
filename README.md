@@ -3,12 +3,12 @@ A tiny HTTP server for broadcasting the status of podman containers on the local
 
 ## Features
 
-- **Minimal SSD Wear**: All data is stored exclusively in RAM - no writes to disk
-- **Secure Access**: Requires API key authentication for all requests
-- **JSON Format**: Uses `podman ps --format json` for container status
-- **Host Metrics**: Reports aggregate CPU usage and CPU temperature when available
-- **Flexible Deployment**: Can run as a systemd service or via cron job
-- **No Dependencies**: Uses only Python standard library
+- All data is stored exclusively in RAM - no writes to disk
+- Requires API key authentication for all requests
+- Uses `podman ps --format json` for container status
+- Reports aggregate CPU usage and CPU temperature when available
+- Can run as a systemd service or via cron job
+- Uses only Python standard library
 
 ## Requirements
 
